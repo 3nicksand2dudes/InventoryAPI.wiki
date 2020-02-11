@@ -10,8 +10,11 @@ git rebase origin/master
 Before pushing commits to master branch do the following:
 
 git add <file name>
+
 git commit
+
 git fetch
+
 git rebase origin/master
 
 git push
