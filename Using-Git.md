@@ -1,13 +1,13 @@
-Welcome to the InventoryAPI wiki!
+InventoryAPI Git Guide
 
 #*WIP*
-When starting to work always:
+## When starting to work always:
 
 - git fetch
 
 - git rebase origin/master
 ------
-Before pushing commits to master branch do the following:
+## Before pushing commits to master branch do the following:
 
 - git add <file name>
 
@@ -20,6 +20,8 @@ Before pushing commits to master branch do the following:
 - git push
 
 ------
+## hiding/stashing away your changes
+
 - git stash : to hide your current changes and set code to current local master
 
 - git stash pop : to unhide your changes
