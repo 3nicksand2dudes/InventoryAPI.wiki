@@ -3,23 +3,23 @@ Welcome to the InventoryAPI wiki!
 #*WIP*
 When starting to work always:
 
-git fetch
+- git fetch
 
-git rebase origin/master
-
+- git rebase origin/master
+------
 Before pushing commits to master branch do the following:
 
-git add <file name>
+- git add <file name>
 
-git commit
+- git commit
 
-git fetch
+- git fetch
 
-git rebase origin/master
+- git rebase origin/master
 
-git push
+- git push
 
 ------
-git stash
+- git stash : to hide your current changes and set code to current local master
 
-git stash pop
+- git stash pop : to unhide your changes
