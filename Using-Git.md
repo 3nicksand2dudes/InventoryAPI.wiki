@@ -1,4 +1,4 @@
-InventoryAPI Git Guide
+# InventoryAPI Git Guide
 
 #*WIP*
 ## When starting to work always:
