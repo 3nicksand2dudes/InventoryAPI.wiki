@@ -4,6 +4,7 @@ Welcome to the InventoryAPI wiki!
 When starting to work always:
 
 git fetch
+
 git rebase origin/master
 
 Before pushing commits to master branch do the following:
@@ -17,4 +18,5 @@ git push
 
 ------
 git stash
+
 git stash pop
