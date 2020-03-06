@@ -6,6 +6,8 @@
 - git fetch
 
 - git rebase origin/master
+
+- git pull --rebase    -> this does the same thing as git fetch && git rebase origin/master
 ------
 ## Before pushing commits to master branch do the following:
 
@@ -13,9 +15,9 @@
 
 - git commit
 
-- git fetch
+- git pull -rebase
 
-- git rebase origin/master
+- fix any merge conflicts if they exist
 
 - git push
 
