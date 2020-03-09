@@ -3,3 +3,5 @@
 ## [[Git Tips|Using Git helpful tips]]
 
 ## [[How to Stay Connected|Communications Tools]]
+
+## [[Resources|Resources]]
